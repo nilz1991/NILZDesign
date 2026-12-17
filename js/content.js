@@ -78,6 +78,29 @@ async function renderHomeProjects(containerSelector) {
   container.innerHTML = featured.map((p, i) => stackedCardHTML(p, i)).join('');
 }
 
+// ── Render home "Featured Projects" (ids from site.home.featured) ──
+// The first card is wide; the others sit two by two beneath it.
+async function renderHomeFeatured(containerSelector) {
+  const container = document.querySelector(containerSelector);
+  if (!container) return;
+  const [projects, site] = await Promise.all([loadProjects(), loadSite()]);
+  const ids = (site.home && site.home.featured) || [];
+  const picks = ids.map(id => projects.find(p => p.id === id)).filter(Boolean);
+  container.innerHTML = picks.map((p, i) => `
+<a class="hf-card${i === 0 ? ' hf-card--lead' : ''}" href="project.html?id=${p.id}">
+  <span class="hf-card__img" style="background-image:url('${p.image}')"></span>
+  <span class="hf-card__shade"></span>
+  <span class="hf-card__num">${String(i + 1).padStart(2, '0')}</span>
+  <span class="hf-card__body">
+    <span class="hf-card__cat">${tf(p, 'category')}</span>
+    <span class="hf-card__title">${tf(p, 'title')}</span>
+    <span class="hf-card__loc">${tf(p, 'location') || ''}</span>
+    ${i === 0 ? `<span class="hf-card__desc">${tf(p, 'description')}</span>` : ''}
+    <span class="hf-card__cta">${t('home.feat_view')} <span class="hf-card__arrow">→</span></span>
+  </span>
+</a>`).join('');
+}
+
 // ── Render home software / tools strip ──────
 async function renderHomeSoftware(containerSelector) {
   const container = document.querySelector(containerSelector);
@@ -345,4 +368,4 @@ async function renderSiteContent(pageKey) {
   }
 }
 
-export { loadData, loadProjects, loadCollections, loadSite, renderHomeProjects, renderHomeSoftware, renderProjectsGrid, renderCollection, renderSiteContent };
+export { loadData, loadProjects, loadCollections, loadSite, renderHomeProjects, renderHomeFeatured, renderHomeSoftware, renderProjectsGrid, renderCollection, renderSiteContent };

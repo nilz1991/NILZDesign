@@ -59,7 +59,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Tajawal:wght@300;400;500;700&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=47">
+  <link rel="stylesheet" href="css/style.css?v=48">
   <script src="js/analytics.js" defer></script>
 </head>
 <body class="hero-page">
@@ -97,42 +97,19 @@
     </div>
   </div>
 
-  <!-- ── Top project: Lidoma. The best pictures, then one sentence; the next section rises over it (js/top-project.js) ── -->
-  <section class="tp" id="top-project">
-
-    <!-- Loose pictures gather into one window; it fills the screen, then settles into a sentence -->
-    <div class="tp-act tp-show" style="--act: 5.8">
-      <div class="tp-stage">
-        <div class="tp-show__head">
-          <p class="section-tag" data-i18n="home.top_tag">Top project</p>
-          <h2 data-i18n="home.top_title">Complete brochure content and visual design <em>for developers and off-plan sales companies</em></h2>
+  <!-- ── Featured projects (ids in _data/site.json → home.featured) ── -->
+  <section class="section section--cream home-featured" id="featured">
+    <div class="container">
+      <div class="home-featured__head">
+        <div>
+          <span class="section-tag" data-i18n="home.feat_tag">Selected Work</span>
+          <h2 class="section-title fade-up" data-i18n="home.feat_title">Featured <em>Projects</em></h2>
         </div>
-        <div class="tp-show__loose" aria-hidden="true">
-          <img src="assets/images/lidoma/top-loose-1.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/images/lidoma/top-loose-2.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/images/lidoma/top-loose-3.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/images/lidoma/top-loose-4.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/images/lidoma/top-loose-5.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/images/lidoma/top-loose-6.webp" alt="" loading="lazy" decoding="async">
-        </div>
-        <div class="tp-say">
-          <span class="section-tag tp-say__tag" data-i18n="home.top_say_tag">The project</span>
-          <div class="tp-say__words">
-            <p class="tp-say__text"><span class="tp-say__slot"></span> <span data-i18n="home.top_say">One studio took Lidoma from the first render to the last page: <em>the visuals, the words, the plans and the sales story.</em></span></p>
-            <i class="tp-say__rule"></i>
-            <p class="tp-say__body" data-i18n="home.top_say_body"></p>
-            <a class="btn btn--solid tp-say__way" href="lidoma/" data-i18n="home.top_end_btn">Open the project</a>
-          </div>
-        </div>
-        <div class="tp-fit tp-show__window" aria-hidden="true">
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-dusk-tall.webp"><img src="assets/images/lidoma/top-dusk.webp" alt="" loading="lazy" decoding="async"></picture>
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-street-tall.webp"><img src="assets/images/lidoma/top-street.webp" alt="" loading="lazy" decoding="async"></picture>
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-roof-tall.webp"><img src="assets/images/lidoma/top-roof.webp" alt="" loading="lazy" decoding="async"></picture>
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-lounge-tall.webp"><img src="assets/images/lidoma/top-lounge.webp" alt="" loading="lazy" decoding="async"></picture>
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-living-tall.webp"><img src="assets/images/lidoma/top-living.webp" alt="" loading="lazy" decoding="async"></picture>
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-master-tall.webp"><img src="assets/images/lidoma/top-master.webp" alt="" loading="lazy" decoding="async"></picture>
-          <picture class="tp-show__pic"><source media="(orientation: portrait)" srcset="assets/images/lidoma/top-cafe-tall.webp"><img src="assets/images/lidoma/top-cafe.webp" alt="" loading="lazy" decoding="async"></picture>
-        </div>
+        <p class="home-featured__intro fade-up delay-1" data-i18n="home.feat_intro"></p>
+      </div>
+      <div id="home-featured" class="hf-grid"></div>
+      <div class="home-featured__more">
+        <a class="btn btn--outline" href="projects.html" data-i18n="btn.all_projects">All Projects</a>
       </div>
     </div>
   </section>
@@ -205,10 +182,9 @@
   <script type="module">
     import { initHeader } from './js/components/header.js';
     import { initFooter } from './js/components/footer.js?v=4';
-    import { loadSite, renderHomeSoftware, renderSiteContent } from './js/content.js?v=4';
+    import { loadSite, renderHomeFeatured, renderHomeSoftware, renderSiteContent } from './js/content.js?v=5';
     import { init as initMain } from './js/main.js';
     import { initI18n, applyStatic, tf, onLangChange } from './js/i18n.js';
-    import { initTopProject } from './js/top-project.js?v=2';
 
     await initI18n();
 
@@ -225,7 +201,6 @@
 
     initHeader();
     initFooter();
-    initTopProject();
 
     // Typewriter reveal for the hero headline: every character is placed (and
     // reserves its space, so nothing reflows) then revealed one-by-one with a
@@ -312,6 +287,7 @@
           if (panel) panel.classList.toggle('is-open', !isOpen);
         });
       }
+      await renderHomeFeatured('#home-featured');
       await renderHomeSoftware('#home-software');
       await renderSiteContent('home');
       animateHeroHeadline();

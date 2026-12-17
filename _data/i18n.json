@@ -966,5 +966,21 @@
   "lidoma.sample_btn": {
     "en": "View the sample",
     "ar": "استعرض النموذج"
+  },
+  "home.feat_tag": {
+    "en": "Selected Work",
+    "ar": "أعمال مختارة"
+  },
+  "home.feat_title": {
+    "en": "Featured <em>Projects</em>",
+    "ar": "مشاريع <em>مميّزة</em>"
+  },
+  "home.feat_intro": {
+    "en": "Five projects that show our range: villas, facades and commercial interiors across Muscat.",
+    "ar": "خمسة مشاريع تُبرز تنوّع أعمالنا: فلل وواجهات وتصاميم داخلية تجارية في أنحاء مسقط."
+  },
+  "home.feat_view": {
+    "en": "View project",
+    "ar": "عرض المشروع"
   }
 }
