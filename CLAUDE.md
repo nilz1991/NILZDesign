@@ -31,6 +31,7 @@ Live: **nilzdesign.com** · Repo: **github.com/nilz1991/NILZDesign** · Host: **
   - `homeTitle` / `homeDescription` → override card on HOME only.
   - `locations[]` (optional) groups sections under named headers (office project).
 - **Categories drive the projects-page grouping.** Canonical (English) `category` values in use: `Interior Design`, `Exterior Design`, `Engineering & Technical Drawings`, `Visualization & Animation`. Group order = `CATEGORY_ORDER` in `js/content.js`; `category` must stay English (grouping/anchor id), `category_ar` is display-only. To add a project to a sub-group card (e.g. all facades under one “Facade Design” card) give it `collection:"facade"`.
+- **`ghala-complex`** (Engineering & Technical Drawings, added 2026-12-19): sheets from the user's QALA PDFs (Design Album Alt. 2 + Site Analysis Report, made at Al Tariq Design). **Client confidentiality rules for such sheets:** crop off the title block/firm footer, blank out plot numbers (own and neighbours'), parcel ids, UTM/GPS coordinates and map tick coordinates, relabel map pins as “THE SITE”, and leave out any sheet on satellite or street-level maps (they pinpoint the plot). Never commit the source PDFs. Credit open data (Copernicus GLO-30, ERA5) in the caption.
 - `sections[]`: `{title, description, renders[]}`. Section gets `id="sec-N"` + appears in the auto Contents index.
 - **`renders[]` types** (the `fit`/keys decide rendering — see `project.html` `renderSection`):
   - default: `{image,caption}` → full-bleed cover, click → lightbox, has zoom badge.

@@ -483,6 +483,72 @@
       ]
     },
     {
+      "id": "ghala-complex",
+      "title": "Ghala Residential & Commercial Complex",
+      "title_ar": "مجمّع غلا السكني والتجاري",
+      "category": "Engineering & Technical Drawings",
+      "category_ar": "الرسومات الهندسية والفنية",
+      "location": "Bausher, Muscat — Oman",
+      "location_ar": "بوشر، مسقط — عُمان",
+      "image": "assets/images/projects/ghala/card.webp",
+      "heroFit": "contain",
+      "description": "Site analysis and schematic design for a G+8 mixed-use building: 32 flats over three shops, with ramp parking in the basement.",
+      "description_ar": "تحليل للموقع وتصميم مبدئي لمبنى متعدد الاستخدامات من طابق أرضي وثمانية طوابق: 32 شقة فوق ثلاثة محال تجارية، مع مواقف سيارات في القبو يُنزل إليها عبر منحدر.",
+      "order": 5,
+      "overview": "A corner plot of 550 m² in Bausher, Muscat, studied from the ground up. The site analysis reads the terrain, drainage, sun and wind, and turns each finding into a design rule. The schematic design that follows fits a ten-stall ramp basement, three street-front shops and eight typical floors of four flats each (one to three bedrooms) around a core of two stairs, two lifts and a light well. Plans, unit layouts with area schedules, a section and all four elevations are shown below.",
+      "overview_ar": "قطعة أرض ركنية مساحتها 550 م² في بوشر بمسقط، دُرست من أساسها. يقرأ تحليل الموقع التضاريس وتصريف المياه والشمس والرياح، ويحوّل كل نتيجة إلى قاعدة تصميمية. ويأتي بعده التصميم المبدئي الذي يضمّ قبوًا بعشرة مواقف يُنزل إليه عبر منحدر، وثلاثة محال على واجهة الشارع، وثمانية طوابق متكررة في كل منها أربع شقق (من غرفة نوم واحدة إلى ثلاث غرف) حول نواة تضم درجين ومصعدين وبئرًا للإنارة. وتُعرض أدناه المخططات، وتوزيع الشقق مع جداول المساحات، ومقطع، والواجهات الأربع.",
+      "sections": [
+        {
+          "title": "Site Analysis",
+          "title_ar": "تحليل الموقع",
+          "description": "A desk study of the site before design: terrain, sun and climate, each read for what it means for the building.",
+          "description_ar": "دراسة مكتبية للموقع قبل التصميم: التضاريس والشمس والمناخ، وقراءة ما يعنيه كلٌّ منها للمبنى.",
+          "renders": [
+            { "image": "assets/images/projects/ghala/site-topography.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Topography</span>A flat coastal plain about 14 m above sea level, with the Hajar foothills to the south. No cut or fill platforms are needed. Terrain data: Copernicus GLO-30.", "caption_ar": "<span class=\"pd-draw-title\">التضاريس</span>سهل ساحلي منبسط على ارتفاع نحو 14 م فوق سطح البحر، وتقع سفوح جبال الحجر إلى الجنوب. لا حاجة إلى أعمال حفر أو ردم. بيانات التضاريس: Copernicus GLO-30." },
+            { "image": "assets/images/projects/ghala/site-sun-path.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Sun Path & Solar Exposure</span>The south and west façades take the strongest sun: deep shading there, glazing and balconies to the north, solar panels on the roof. Climate data: ERA5 (Open-Meteo).", "caption_ar": "<span class=\"pd-draw-title\">مسار الشمس والتعرّض الشمسي</span>تتلقى الواجهتان الجنوبية والغربية أشدّ أشعة الشمس: تظليل عميق عليهما، والزجاج والشرفات نحو الشمال، والألواح الشمسية على السطح. بيانات المناخ: ERA5 (Open-Meteo)." },
+            { "image": "assets/images/projects/ghala/site-wind-climate.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Wind & Climate</span>A day breeze from the north-east and long hot months: an open north frontage and a shaded roof terrace. Climate data: ERA5 (Open-Meteo).", "caption_ar": "<span class=\"pd-draw-title\">الرياح والمناخ</span>نسيم نهاري من الشمال الشرقي وأشهر حارة طويلة: واجهة شمالية مفتوحة وشرفة سطح مظلّلة. بيانات المناخ: ERA5 (Open-Meteo)." }
+          ]
+        },
+        {
+          "title": "Plans",
+          "title_ar": "المخططات",
+          "description": "From the site to the typical floor: access, parking, shops and flats.",
+          "description_ar": "من الموقع إلى الطابق المتكرر: المداخل والمواقف والمحال والشقق.",
+          "renders": [
+            { "image": "assets/images/projects/ghala/site-plan.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Site Plan</span>Building footprint of 500.8 m² (91% of the plot), entrances for residents and shops, and the ramp to the basement.", "caption_ar": "<span class=\"pd-draw-title\">مخطط الموقع</span>مسطح بناء 500.8 م² (91% من مساحة القطعة)، ومداخل السكان والمحال، والمنحدر المؤدي إلى القبو." },
+            { "image": "assets/images/projects/ghala/basement-plan.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Basement Plan</span>Ten parking stalls of 2.50 × 5.00 m reached by a ramp, with no mechanical car lift.", "caption_ar": "<span class=\"pd-draw-title\">مخطط القبو</span>عشرة مواقف بأبعاد 2.50 × 5.00 م يُوصل إليها عبر منحدر، دون مصعد سيارات ميكانيكي." },
+            { "image": "assets/images/projects/ghala/ground-floor-plan.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Ground Floor Plan</span>Three shops on the two busiest frontages and the residents’ lobby on the north road.", "caption_ar": "<span class=\"pd-draw-title\">مخطط الطابق الأرضي</span>ثلاثة محال على الواجهتين الأكثر حركة، وبهو السكان على الطريق الشمالي." },
+            { "image": "assets/images/projects/ghala/typical-floor-plan.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Typical Floor Plan · L1–L8</span>Four flats per floor around two stairs, two lifts and a light well.", "caption_ar": "<span class=\"pd-draw-title\">مخطط الطابق المتكرر · من الأول إلى الثامن</span>أربع شقق في كل طابق حول درجين ومصعدين وبئر للإنارة." }
+          ]
+        },
+        {
+          "title": "Apartment Units",
+          "title_ar": "الشقق السكنية",
+          "description": "Each flat drawn at a larger scale with its own area schedule.",
+          "description_ar": "كل شقة مرسومة بمقياس أكبر مع جدول مساحاتها.",
+          "renders": [
+            { "image": "assets/images/projects/ghala/unit-a.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Unit A · 2 Bedrooms</span>North-west corner, 86.8 m² gross with balcony, with its area schedule.", "caption_ar": "<span class=\"pd-draw-title\">الشقة A · غرفتا نوم</span>الركن الشمالي الغربي، 86.8 م² إجمالًا مع الشرفة، مع جدول مساحاتها." },
+            { "image": "assets/images/projects/ghala/unit-b.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Unit B · 2 Bedrooms</span>North-east corner, 108.1 m² gross with balcony.", "caption_ar": "<span class=\"pd-draw-title\">الشقة B · غرفتا نوم</span>الركن الشمالي الشرقي، 108.1 م² إجمالًا مع الشرفة." },
+            { "image": "assets/images/projects/ghala/unit-c.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Unit C · 1 Bedroom</span>South-west corner, 78.5 m² gross with balcony.", "caption_ar": "<span class=\"pd-draw-title\">الشقة C · غرفة نوم واحدة</span>الركن الجنوبي الغربي، 78.5 م² إجمالًا مع الشرفة." },
+            { "image": "assets/images/projects/ghala/unit-d.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Unit D · 3 Bedrooms</span>South-east corner, 111.0 m² gross with balcony.", "caption_ar": "<span class=\"pd-draw-title\">الشقة D · ثلاث غرف نوم</span>الركن الجنوبي الشرقي، 111.0 م² إجمالًا مع الشرفة." }
+          ]
+        },
+        {
+          "title": "Section & Elevations",
+          "title_ar": "المقطع والواجهات",
+          "description": "The building in height: ground floor, eight typical floors and the basement.",
+          "description_ar": "المبنى في ارتفاعه: الطابق الأرضي وثمانية طوابق متكررة والقبو.",
+          "renders": [
+            { "image": "assets/images/projects/ghala/section-a.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">Section A–A</span>Through the stairs and lifts, from the basement to the roof.", "caption_ar": "<span class=\"pd-draw-title\">المقطع A–A</span>مقطع عبر الأدراج والمصاعد، من القبو إلى السطح." },
+            { "image": "assets/images/projects/ghala/elevation-south.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">South Elevation</span>", "caption_ar": "<span class=\"pd-draw-title\">الواجهة الجنوبية</span>" },
+            { "image": "assets/images/projects/ghala/elevation-north.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">North Elevation</span>", "caption_ar": "<span class=\"pd-draw-title\">الواجهة الشمالية</span>" },
+            { "image": "assets/images/projects/ghala/elevation-east.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">East Elevation</span>", "caption_ar": "<span class=\"pd-draw-title\">الواجهة الشرقية</span>" },
+            { "image": "assets/images/projects/ghala/elevation-west.webp", "fit": "drawing", "caption": "<span class=\"pd-draw-title\">West Elevation</span>", "caption_ar": "<span class=\"pd-draw-title\">الواجهة الغربية</span>" }
+          ]
+        }
+      ]
+    },
+    {
       "id": "master-suite",
       "collection": "residential",
       "title": "Master Suite Design — Al Ozaiba Villa",
