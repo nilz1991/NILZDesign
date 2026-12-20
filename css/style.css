@@ -1111,6 +1111,10 @@ h1, h2, h3, h4 {
 
 /* ─── Clickable project card hint ─────────── */
 .project-card--clickable { cursor: pointer; }
+/* Drawing projects: the card has no background, the drawing (transparent) sits on the page */
+.project-card--wire { background: transparent; border: 1px solid rgba(27,43,75,0.12); }
+.project-card--wire:hover { box-shadow: none; border-color: rgba(184,160,110,0.6); }
+.project-card--wire .project-card__img { background-size: contain; background-repeat: no-repeat; }
 .project-card__img { position: relative; }
 .project-card__badge {
   position: absolute; top: 14px; left: 14px; z-index: 2;

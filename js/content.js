@@ -32,7 +32,7 @@ async function loadSite() {
 // item.categoryLabel is the localised text shown on the card.
 function gridCardHTML(item) {
   return `
-<a class="project-card project-card--clickable" href="${item.href}" data-category="${item.category}">
+<a class="project-card project-card--clickable${item.wire ? ' project-card--wire' : ''}" href="${item.href}" data-category="${item.category}">
   <div class="project-card__img" style="background-image:url('${item.image}')">
     ${item.badge ? `<span class="project-card__badge">${item.badge}</span>` : ''}
     <span class="project-card__view">${item.cta || t('card.view_details')}<span class="project-card__view-icon">→</span></span>
@@ -53,6 +53,7 @@ function projectToItem(p) {
     image: p.image, category: p.category, categoryLabel: tf(p, 'category'),
     title: tf(p, 'title'),
     location: tf(p, 'location'), description: tf(p, 'description'),
+    wire: p.cardStyle === 'wire',
   };
 }
 
