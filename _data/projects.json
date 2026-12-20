@@ -577,16 +577,9 @@
       "description": "A complete construction detail album for a private master suite: bedroom, walk-in closet and master bathroom, in 23 A2 sheets.",
       "description_ar": "ألبوم تفاصيل تنفيذية متكامل لجناح نوم رئيسي خاص يضم غرفة النوم وغرفة الملابس والحمّام الرئيسي، في 23 لوحة بمقاس A2.",
       "order": 6,
-      "overview": "The full interior detail album behind the Al Azaiba master suite, issued for construction review. It covers every finish and joinery element: the reflected ceiling and lighting setting-out, the stepped tray ceiling, the upholstered headboard wall, the glass-door and south wardrobes, the dressing table with its backlit mirror, the entry door and shoe cabinet, and the master bathroom from floor setting-out to vanity, tub platform, shower, WC and niches. Each sheet pairs elevations and sections (1:25 to 1:2) with axonometrics, a material and fixing schedule and step-by-step execution notes, so the design can be built on site exactly as intended. All sheets are shown below; the complete album can also be downloaded as a PDF.",
-      "overview_ar": "ألبوم التفاصيل الداخلية الكامل لجناح النوم الرئيسي في العذيبة، صدر للمراجعة قبل التنفيذ. يغطي جميع عناصر التشطيب والنجارة: مخطط السقف المعكوس وتوزيع الإضاءة، والسقف المتدرج، وجدار رأس السرير المنجّد، وخزانتي الملابس ذات الأبواب الزجاجية والجنوبية، وطاولة الزينة مع مرآتها ذات الإضاءة الخلفية، وباب المدخل وخزانة الأحذية، والحمّام الرئيسي من توزيع الأرضيات إلى المغسلة ومنصة حوض الاستحمام والدُّش ودورة المياه والكُوّات. تجمع كل لوحة بين الواجهات والمقاطع (بمقاييس من 1:25 إلى 1:2) والمناظير المحورية وجدول المواد وطرق التثبيت وملاحظات التنفيذ خطوة بخطوة، ليُنفَّذ التصميم في الموقع تمامًا كما صُمّم. تُعرض اللوحات كلها أدناه، ويمكن أيضًا تنزيل الألبوم كاملًا بصيغة PDF.",
+      "overview": "The full interior detail album behind the Al Azaiba master suite, issued for construction review. It covers every finish and joinery element: the reflected ceiling and lighting setting-out, the stepped tray ceiling, the upholstered headboard wall, the glass-door and south wardrobes, the dressing table with its backlit mirror, the entry door and shoe cabinet, and the master bathroom from floor setting-out to vanity, tub platform, shower, WC and niches. Each sheet pairs elevations and sections (1:25 to 1:2) with axonometrics, a material and fixing schedule and step-by-step execution notes, so the design can be built on site exactly as intended. All sheets are shown below.",
+      "overview_ar": "ألبوم التفاصيل الداخلية الكامل لجناح النوم الرئيسي في العذيبة، صدر للمراجعة قبل التنفيذ. يغطي جميع عناصر التشطيب والنجارة: مخطط السقف المعكوس وتوزيع الإضاءة، والسقف المتدرج، وجدار رأس السرير المنجّد، وخزانتي الملابس ذات الأبواب الزجاجية والجنوبية، وطاولة الزينة مع مرآتها ذات الإضاءة الخلفية، وباب المدخل وخزانة الأحذية، والحمّام الرئيسي من توزيع الأرضيات إلى المغسلة ومنصة حوض الاستحمام والدُّش ودورة المياه والكُوّات. تجمع كل لوحة بين الواجهات والمقاطع (بمقاييس من 1:25 إلى 1:2) والمناظير المحورية وجدول المواد وطرق التثبيت وملاحظات التنفيذ خطوة بخطوة، ليُنفَّذ التصميم في الموقع تمامًا كما صُمّم. تُعرض اللوحات كلها أدناه.",
       "links": [
-        {
-          "href": "assets/pdf/NILZDESIGN-Master-Bedroom-Suite-Detail-Album.pdf",
-          "label": "Download the full album (PDF, 11 MB)",
-          "label_ar": "تنزيل الألبوم كاملًا (PDF، 11 ميغابايت)",
-          "style": "gold",
-          "download": true
-        },
         {
           "href": "project.html?id=master-suite",
           "label": "See the design renders",
