@@ -1464,6 +1464,7 @@ a.contact-info__value:hover { color: var(--gold); }
   color: var(--white);
   margin-bottom: 18px;
 }
+.pd-hero__title--long { font-size: clamp(2rem, 3.6vw, 3.4rem); max-width: 22ch; }
 .pd-hero__loc {
   color: rgba(255,255,255,0.5);
   font-size: 0.9rem;
