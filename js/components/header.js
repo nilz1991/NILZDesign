@@ -70,7 +70,7 @@ export function initHeader() {
   // so it keeps working after the header is rebuilt on a language switch.
   const setScrolled = () => {
     const h = document.getElementById('site-header');
-    if (h) h.classList.toggle('scrolled', window.scrollY > 60);
+    if (h) h.classList.toggle('scrolled', window.scrollY > 60 || document.documentElement.classList.contains('hdr-solid'));
   };
   window.addEventListener('scroll', setScrolled, { passive: true });
 

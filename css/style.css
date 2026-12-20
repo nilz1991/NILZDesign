@@ -1475,6 +1475,25 @@ a.contact-info__value:hover { color: var(--gold); }
   letter-spacing: 0.1em;
 }
 
+/* Light hero for drawing projects (heroStyle:"light"): the transparent drawing on the page colour, dark text.
+   Desktop: text on one side, drawing on the other (never on top of each other). Phone: drawing above, text below. */
+.pd-hero--light { background: var(--cream); align-items: center; height: 78svh; min-height: 560px; }
+.pd-hero--light .pd-hero__overlay { display: none; }
+.pd-hero--light .pd-hero__bg { inset: 120px 4% 70px 50%; width: auto; height: auto; opacity: 1; background-size: contain; background-repeat: no-repeat; background-position: center; }
+html[dir="rtl"] .pd-hero--light .pd-hero__bg { inset: 120px 50% 70px 4%; }
+.pd-hero--light .pd-hero__content { width: 100%; padding-top: 96px; padding-bottom: 0; }
+.pd-hero--light .pd-hero__content > * { max-width: 44%; }
+.pd-hero--light .pd-hero__back { color: rgba(27,43,75,0.55); }
+.pd-hero--light .pd-hero__back:hover { color: var(--gold); }
+.pd-hero--light .pd-hero__title { color: var(--navy); font-size: clamp(2rem, 3.4vw, 3.3rem); }
+.pd-hero--light .pd-hero__loc { color: var(--gray); }
+@media (max-width: 860px) {
+  .pd-hero--light { display: block; height: auto; min-height: 0; padding-top: 92px; }
+  .pd-hero--light .pd-hero__bg, html[dir="rtl"] .pd-hero--light .pd-hero__bg { position: relative; inset: auto; display: block; width: auto; height: 64vw; margin: 12px 5% 4px; }
+  .pd-hero--light .pd-hero__content { padding-top: 16px; padding-bottom: 44px; }
+  .pd-hero--light .pd-hero__content > * { max-width: 100%; }
+  .pd-hero--light .pd-hero__title { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+}
 /* Overview */
 .pd-overview {
   background: var(--white);
