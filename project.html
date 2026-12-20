@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Tajawal:wght@300;400;500;700&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=48">
+  <link rel="stylesheet" href="css/style.css?v=49">
 </head>
 <body>
 
@@ -48,6 +48,7 @@
       <div class="pd-overview__inner">
         <span class="pd-overview__label" data-i18n="pd.overview">Project Overview</span>
         <p class="pd-overview__text" id="pd-overview-text"></p>
+        <div class="pd-overview__actions" id="pd-overview-actions" hidden></div>
       </div>
     </div>
   </section>
@@ -313,6 +314,12 @@
       document.getElementById('pd-hero-title').textContent = tf(p, 'title');
       document.getElementById('pd-hero-loc').textContent   = tf(p, 'location');
       document.getElementById('pd-overview-text').textContent = tf(p, 'overview') || tf(p, 'description');
+
+      // Optional buttons under the overview (e.g. full PDF album, related project): p.links[]
+      const actionsEl = document.getElementById('pd-overview-actions');
+      const links = Array.isArray(p.links) ? p.links : [];
+      actionsEl.innerHTML = links.map(l => `<a class="btn btn--${l.style === 'gold' ? 'gold' : 'outline'}" href="${l.href}"${l.download ? ' target="_blank" rel="noopener"' : ''}>${tf(l, 'label')}</a>`).join('');
+      actionsEl.hidden = links.length === 0;
 
       // Structure: locations[] → sections[] → renders[].
       const locations = p.locations

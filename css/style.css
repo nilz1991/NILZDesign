@@ -1490,6 +1490,16 @@ a.contact-info__value:hover { color: var(--gold); }
   line-height: 1.9;
   color: var(--gray);
 }
+.pd-overview__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+.pd-overview__actions[hidden] { display: none; }
+@media (max-width: 600px) {
+  .pd-overview__actions .btn { width: 100%; justify-content: center; text-align: center; }
+}
 
 /* Sections */
 /* Location group heading (when a project has multiple locations) */

@@ -549,6 +549,205 @@
       ]
     },
     {
+      "id": "master-suite-details",
+      "title": "Master Suite — Interior Detail Design",
+      "title_ar": "الجناح الرئيسي — تصميم التفاصيل الداخلية",
+      "category": "Engineering & Technical Drawings",
+      "category_ar": "الرسومات الهندسية والفنية",
+      "location": "Al Azaiba, Muscat — Oman",
+      "location_ar": "العذيبة، مسقط — عُمان",
+      "image": "assets/images/projects/master-suite-details/card.webp",
+      "heroFit": "contain",
+      "description": "A complete construction detail album for a private master suite: bedroom, walk-in closet and master bathroom, in 23 A2 sheets.",
+      "description_ar": "ألبوم تفاصيل تنفيذية متكامل لجناح نوم رئيسي خاص يضم غرفة النوم وغرفة الملابس والحمّام الرئيسي، في 23 لوحة بمقاس A2.",
+      "order": 6,
+      "overview": "The full interior detail album behind the Al Azaiba master suite, issued for construction review. It covers every finish and joinery element: the reflected ceiling and lighting setting-out, the stepped tray ceiling, the upholstered headboard wall, the glass-door and south wardrobes, the dressing table with its backlit mirror, the entry door and shoe cabinet, and the master bathroom from floor setting-out to vanity, tub platform, shower, WC and niches. Each sheet pairs elevations and sections (1:25 to 1:2) with axonometrics, a material and fixing schedule and step-by-step execution notes, so the design can be built on site exactly as intended. All sheets are shown below; the complete album can also be downloaded as a PDF.",
+      "overview_ar": "ألبوم التفاصيل الداخلية الكامل لجناح النوم الرئيسي في العذيبة، صدر للمراجعة قبل التنفيذ. يغطي جميع عناصر التشطيب والنجارة: مخطط السقف المعكوس وتوزيع الإضاءة، والسقف المتدرج، وجدار رأس السرير المنجّد، وخزانتي الملابس ذات الأبواب الزجاجية والجنوبية، وطاولة الزينة مع مرآتها ذات الإضاءة الخلفية، وباب المدخل وخزانة الأحذية، والحمّام الرئيسي من توزيع الأرضيات إلى المغسلة ومنصة حوض الاستحمام والدُّش ودورة المياه والكُوّات. تجمع كل لوحة بين الواجهات والمقاطع (بمقاييس من 1:25 إلى 1:2) والمناظير المحورية وجدول المواد وطرق التثبيت وملاحظات التنفيذ خطوة بخطوة، ليُنفَّذ التصميم في الموقع تمامًا كما صُمّم. تُعرض اللوحات كلها أدناه، ويمكن أيضًا تنزيل الألبوم كاملًا بصيغة PDF.",
+      "links": [
+        {
+          "href": "assets/pdf/NILZDESIGN-Master-Bedroom-Suite-Detail-Album.pdf",
+          "label": "Download the full album (PDF, 11 MB)",
+          "label_ar": "تنزيل الألبوم كاملًا (PDF، 11 ميغابايت)",
+          "style": "gold",
+          "download": true
+        },
+        {
+          "href": "project.html?id=master-suite",
+          "label": "See the design renders",
+          "label_ar": "مشاهدة صور التصميم",
+          "style": "outline"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Album & Setting-Out",
+          "title_ar": "الألبوم ومخطط التوقيع",
+          "description": "How the album is organised: eight zones on one key plan, and the setting-out every other sheet refers to.",
+          "description_ar": "طريقة تنظيم الألبوم: ثماني مناطق على مسقط مرجعي واحد، والتوقيع الذي تعود إليه سائر اللوحات.",
+          "renders": [
+            {
+              "image": "assets/images/projects/master-suite-details/g-000-contents.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">G-000 · Album Contents</span>Section index, zone plan and the approved design renders the details are drawn from.",
+              "caption_ar": "<span class=\"pd-draw-title\">G-000 · محتويات الألبوم</span>فهرس الأقسام ومخطط المناطق وصور التصميم المعتمدة التي رُسمت منها التفاصيل."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-101-key-plan.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-101 · Key Plan</span>Bedroom, walk-in closet and bathroom set out in one plan, with the drawing list.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-101 · المسقط المرجعي</span>غرفة النوم وغرفة الملابس والحمّام موقّعة في مسقط واحد، مع قائمة اللوحات."
+            }
+          ]
+        },
+        {
+          "title": "Ceilings & Lighting",
+          "title_ar": "الأسقف والإضاءة",
+          "description": "The reflected ceiling plan and the gypsum details that carry the lighting.",
+          "description_ar": "مخطط السقف المعكوس وتفاصيل الجبس التي تحمل الإضاءة.",
+          "renders": [
+            {
+              "image": "assets/images/projects/master-suite-details/a-201-reflected-ceiling.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-201 · Reflected Ceiling Plan</span>Ceiling levels and lighting setting-out for the whole suite, with a bedroom ceiling axonometric.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-201 · مخطط السقف المعكوس</span>مناسيب الأسقف وتوزيع الإضاءة في الجناح كله، مع منظور محوري لسقف غرفة النوم."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-202-ceiling-details.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-202 · Ceiling Details</span>Stepped tray ceiling, curtain pocket, vanity cove, chandelier support, magnetic track and radius corner framing.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-202 · تفاصيل الأسقف</span>السقف المتدرج وجيب الستارة وكورنيش المغسلة ودعامة الثريا والمسار المغناطيسي وهيكل الزاوية المنحنية."
+            }
+          ]
+        },
+        {
+          "title": "Bedroom Walls",
+          "title_ar": "جدران غرفة النوم",
+          "description": "The upholstered headboard wall and the middle wall, from elevation down to fixing details.",
+          "description_ar": "جدار رأس السرير المنجّد والجدار الأوسط، من الواجهة حتى تفاصيل التثبيت.",
+          "renders": [
+            {
+              "image": "assets/images/projects/master-suite-details/a-301-headboard-elevation.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-301 · Headboard Wall</span>Elevation E1, plan section at +1500 and an assembled-wall axonometric, with keynotes, finish schedule and bedside electrical setting-out.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-301 · جدار رأس السرير</span>الواجهة E1 ومقطع أفقي على منسوب ‎+1500 ومنظور محوري للجدار مجمّعًا، مع الملاحظات المرقّمة وجدول التشطيبات وتوزيع الكهرباء بجانب السرير."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-302-headboard-section.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-302 · Headboard Wall · Section</span>Section A-A through the upholstered panel, with the central panel, recessed fillet and slat panel in plan.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-302 · جدار رأس السرير · المقطع</span>المقطع A-A عبر اللوح المنجّد، مع اللوح الأوسط والحافة الغائرة ولوح الشرائح في المسقط."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-303-headboard-details.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-303 · Headboard Wall · Vertical Details</span>Panel head at the ceiling, panel joints, frame moulding profiles and the floor junction, with installation steps.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-303 · جدار رأس السرير · التفاصيل الرأسية</span>رأس اللوح عند السقف ووصلات الألواح ومقاطع إطارات الكرانيش والتقاء الأرضية، مع خطوات التركيب."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-401-middle-wall.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-401 · Middle Wall</span>Bedroom-side elevation, plan and details: frame mouldings, sconce outlet, skirting and wall cap.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-401 · الجدار الأوسط</span>الواجهة من جهة غرفة النوم والمسقط والتفاصيل: إطارات الكرانيش ومخرج الإضاءة الجدارية والوزرة وغطاء الجدار."
+            }
+          ]
+        },
+        {
+          "title": "Dressing & Wardrobes",
+          "title_ar": "طاولة الزينة وخزائن الملابس",
+          "description": "Joinery drawn to shop-drawing level: modules, hanging heights, LED, hardware and fixing.",
+          "description_ar": "أعمال نجارة مرسومة بمستوى رسومات الورشة: الوحدات وارتفاعات التعليق والإضاءة والإكسسوارات والتثبيت.",
+          "renders": [
+            {
+              "image": "assets/images/projects/master-suite-details/a-501-dressing-table.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-501 · Dressing Table + Mirror</span>Plan, elevations and details of the dressing table, backlit mirror and curved drawer end.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-501 · طاولة الزينة والمرآة</span>مسقط طاولة الزينة وواجهاتها وتفاصيلها، مع المرآة ذات الإضاءة الخلفية ونهاية الأدراج المنحنية."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-601-glass-wardrobe.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-601 · Glass Wardrobe · East Wall</span>External elevation, complete internal fit-out, plan and the module schedule with ergonomic checks.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-601 · خزانة الملابس الزجاجية · الجدار الشرقي</span>الواجهة الخارجية والتجهيز الداخلي الكامل والمسقط وجدول الوحدات مع التحقق من المقاسات المريحة."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-602-glass-wardrobe-section.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-602 · Glass Wardrobe · Section</span>Module section, glass door frame and hinge, shelf with recessed LED profile and module axonometric.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-602 · خزانة الملابس الزجاجية · المقطع</span>مقطع الوحدة وإطار الباب الزجاجي ومفصلاته، والرف مع مجرى الإضاءة الغائر، ومنظور محوري للوحدة."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-603-glass-wardrobe-fittings.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-603 · Glass Wardrobe · Fittings</span>Internal drawer, hanging rail fixing, plinth levelling, corner junction, vertical LED and hardware schedule.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-603 · خزانة الملابس الزجاجية · التجهيزات</span>الدرج الداخلي وتثبيت قضيب التعليق وضبط القاعدة والتقاء الزاوية والإضاءة الرأسية وجدول الإكسسوارات."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-611-south-wardrobe.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-611 · South Wardrobe Unit</span>Elevation, plan and details: door module, hanging bay, lit shelf nosing and concealed shelf fixing.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-611 · وحدة الخزانة الجنوبية</span>الواجهة والمسقط والتفاصيل: وحدة الباب وفتحة التعليق وحافة الرف المضاءة والتثبيت المخفي للرفوف."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-612-south-wardrobe-doors.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-612 · South Wardrobe · Doors</span>Door decor and handle details: panel top and bead, leaf bottom, meeting stiles and hinge side.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-612 · الخزانة الجنوبية · الأبواب</span>زخرفة الأبواب وتفاصيل المقابض: أعلى اللوح والحلية وأسفل الضلفة والتقاء الضلفتين وجهة المفصلات."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-701-shoe-cabinet-entry.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-701 · Shoe Cabinet at Entry</span>Shoe cabinet elevations, slat feature panel, console top, recessed plinth and entry door jamb.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-701 · خزانة الأحذية عند المدخل</span>واجهات خزانة الأحذية ولوح الشرائح المميّز وسطح الكونسول والقاعدة الغائرة وحلق باب المدخل."
+            }
+          ]
+        },
+        {
+          "title": "Master Bathroom",
+          "title_ar": "الحمّام الرئيسي",
+          "description": "Wet-area detailing: tile and slab setting-out, falls, waterproofing, glass and concealed fixings.",
+          "description_ar": "تفاصيل المناطق الرطبة: توزيع البلاط والألواح والميول والعزل المائي والزجاج والتثبيت المخفي.",
+          "renders": [
+            {
+              "image": "assets/images/projects/master-suite-details/a-801-bathroom-plan.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-801 · Bathroom Plan</span>Floor finish and setting-out, typical floor build-up, linear shower drain and door thresholds.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-801 · مسقط الحمّام</span>تشطيب الأرضية وتوقيعها، وطبقات الأرضية النموذجية، ومصرف الدُّش الطولي، وعتبات الأبواب."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-802-bathroom-elevations.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-802 · Bathroom Wall Elevations</span>All four walls with the tile and slab layout.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-802 · واجهات جدران الحمّام</span>الجدران الأربعة مع توزيع البلاط والألواح."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-803-vanity-mirrors.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-803 · Vanity + Mirrors</span>Plan, elevation and section of the double vanity, steel sub-frame, mirror edge and ceiling cove.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-803 · المغسلة والمرايا</span>مسقط المغسلة المزدوجة وواجهتها ومقطعها، والهيكل الفولاذي الحامل، وحافة المرآة، وكورنيش السقف."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-804-tub-platform.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-804 · Tub + Platform</span>Tub wall elevation, plan and sections, platform nosing and riser, tub waste and filler.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-804 · حوض الاستحمام والمنصة</span>واجهة جدار الحوض ومسقطه ومقاطعه، وحافة المنصة وقائمتها، ومصرف الحوض وصنبور التعبئة."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-805-shower-wc.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-805 · Shower + WC</span>Plan, shower and WC sections, glass floor channel and head stabiliser, and an axonometric of the zone.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-805 · الدُّش ودورة المياه</span>المسقط ومقاطع الدُّش ودورة المياه، ومجرى الزجاج في الأرضية ومثبّت الزجاج العلوي، ومنظور محوري للمنطقة."
+            },
+            {
+              "image": "assets/images/projects/master-suite-details/a-806-niches-fixings.webp",
+              "fit": "drawing",
+              "caption": "<span class=\"pd-draw-title\">A-806 · Niches + Fixings</span>Recessed lit niches, slab joints, the niche tower and pendant fixing.",
+              "caption_ar": "<span class=\"pd-draw-title\">A-806 · الكُوّات والتثبيتات</span>الكُوّات الغائرة المضاءة ووصلات الألواح وبرج الكُوّات وتثبيت الإضاءة المعلّقة."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "master-suite",
       "collection": "residential",
       "title": "Master Suite Design — Al Ozaiba Villa",
@@ -564,6 +763,14 @@
       "order": 5,
       "overview": "A complete master suite for a villa in Al Ozaiba, Muscat, designed as a single, cohesive retreat. A warm ivory-and-champagne palette runs from the bedroom and reading nook through a generous walk-in dressing room and into an onyx-clad ensuite. Natural marble and onyx, brushed brass, fluted oak, and large-format porcelain were chosen to be as durable and easy to maintain as they are beautiful.",
       "overview_ar": "جناحٌ رئيسي متكامل لفيلا في العذيبة، مسقط، صُمّم كملاذٍ واحد متناغم. تمتدّ لوحة دافئة من العاجي والشمبانيا من غرفة النوم وركن القراءة عبر غرفة ملابس واسعة وصولًا إلى حمّامٍ داخلي مكسوّ بالأونيكس. اختير الرخام والأونيكس الطبيعيان والنحاس المصقول والبلوط المضلّع والبورسلان كبير المقاس ليكون متينًا وسهل العناية بقدر ما هو جميل.",
+      "links": [
+        {
+          "href": "project.html?id=master-suite-details",
+          "label": "See the construction details",
+          "label_ar": "مشاهدة التفاصيل التنفيذية",
+          "style": "outline"
+        }
+      ],
       "sections": [
         {
           "title": "Rest Area & Closet",
