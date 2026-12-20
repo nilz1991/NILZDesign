@@ -35,6 +35,18 @@
       "image": "assets/images/projects/exterior/3/01.jpg",
       "description": "Modern villa facades — clean volumes, refined materials, and integrated architectural lighting. Explore each individually.",
       "description_ar": "واجهات فلل عصرية — كتلٌ نظيفة، ومواد راقية، وإضاءة معمارية مدمجة. تصفّح كلًّا منها على حدة."
+    },
+    {
+      "id": "technical",
+      "title": "Plans & Technical Drawings",
+      "title_ar": "المخططات والرسومات الفنية",
+      "category": "Engineering & Technical Drawings",
+      "category_ar": "الرسومات الهندسية والفنية",
+      "location": "Muscat, Oman",
+      "location_ar": "مسقط، عُمان",
+      "image": "assets/images/projects/plans-details/card.webp",
+      "description": "Working drawings, schematic design and interior detail albums — from site analysis and plans to joinery and bathroom details. Explore each set individually.",
+      "description_ar": "رسومات تنفيذية وتصاميم مبدئية وألبومات تفاصيل داخلية — من تحليل الموقع والمخططات إلى تفاصيل النجارة والحمّامات. تصفّح كل مجموعة على حدة."
     }
   ],
   "projects": [
@@ -423,6 +435,7 @@
     },
     {
       "id": "terrace-pergola",
+      "collection": "technical",
       "title": "Plans & Details",
       "title_ar": "المخططات والتفاصيل",
       "category": "Engineering & Technical Drawings",
@@ -484,6 +497,7 @@
     },
     {
       "id": "ghala-complex",
+      "collection": "technical",
       "title": "Ghala Residential & Commercial Complex",
       "title_ar": "مجمّع غلا السكني والتجاري",
       "category": "Engineering & Technical Drawings",
@@ -550,6 +564,7 @@
     },
     {
       "id": "master-suite-details",
+      "collection": "technical",
       "title": "Master Suite — Interior Detail Design",
       "title_ar": "الجناح الرئيسي — تصميم التفاصيل الداخلية",
       "category": "Engineering & Technical Drawings",
