@@ -1888,6 +1888,7 @@ a.contact-info__value:hover { color: var(--gold); }
 .pd-lightbox img {
   max-width: 100%; max-height: 100%;
   object-fit: contain; border-radius: 4px;
+  background: #fff;
   box-shadow: 0 20px 60px rgba(0,0,0,0.5);
   cursor: zoom-in;
   transform-origin: 0 0;
