@@ -71,7 +71,16 @@
     ],
     "featured": [
       "villa-facade",
-      "exterior-desert-villa",
+      {
+        "href": "lidoma/",
+        "image": "assets/images/lidoma/top-dusk.webp",
+        "title": "Lidoma",
+        "title_ar": "ليدوما",
+        "category": "Sales & Marketing Design",
+        "category_ar": "تصميم المبيعات والتسويق",
+        "location": "Al Mabaila, Muscat — Oman",
+        "location_ar": "المعبيلة، مسقط — عُمان"
+      },
       "al-khodh-villa",
       "kindergarten",
       "exterior-classical-villa"

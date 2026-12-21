@@ -86,9 +86,11 @@ async function renderHomeFeatured(containerSelector) {
   if (!container) return;
   const [projects, site] = await Promise.all([loadProjects(), loadSite()]);
   const ids = (site.home && site.home.featured) || [];
-  const picks = ids.map(id => projects.find(p => p.id === id)).filter(Boolean);
+  // An entry is a project id, or a whole card {href,image,title,category,location,…} for pages
+  // that are not in projects.json (e.g. Lidoma).
+  const picks = ids.map(id => (typeof id === 'string' ? projects.find(p => p.id === id) : id)).filter(Boolean);
   container.innerHTML = picks.map((p, i) => `
-<a class="hf-card${i === 0 ? ' hf-card--lead' : ''}" href="project.html?id=${p.id}">
+<a class="hf-card${i === 0 ? ' hf-card--lead' : ''}" href="${p.href || `project.html?id=${p.id}`}">
   <span class="hf-card__img" style="background-image:url('${p.image}')"></span>
   <span class="hf-card__shade"></span>
   <span class="hf-card__num">${String(i + 1).padStart(2, '0')}</span>
